@@ -1,0 +1,21 @@
+#include<iostream>
+#include<fstream>
+using namespace std;
+int main(){
+	int data;
+	ifstream file("data_nol.txt");
+	if(file){
+		cout<<"File sukses dibuka!"<<endl;
+		
+		int i=0;
+		while(i<7 && file>>data){
+			cout<<data<<endl;
+			i++;
+		}
+		file.close();
+		return 0;
+	}else {
+		cout<<"File gagal dibuka!"<<endl;
+		return 1;
+	}
+}
